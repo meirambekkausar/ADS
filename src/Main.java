@@ -45,8 +45,8 @@ public class Main {
      * Explanation: The function processes each of the n elements exactly once through n recursive calls.
      */
     public static int sumArray(int[] arr, int n) {
-        if (n <= 0) return 0  ; // base case
-        return arr[n - 1] + sumArray(arr, n - 1); // recursive step
+        if (n <= 0) return 0  ;
+        return arr[n - 1] + sumArray(arr, n - 1);
     }
 
     /**
@@ -55,8 +55,8 @@ public class Main {
      * Explanation: function performs n recursive calls to calculate each power level and sum them.
      */
     public static int sumPowers(int b, int n) {
-        if (n == 0) return 1; // base case : b'0 is always 1
-        return (int)Math.pow(b, n) + sumPowers(b, n - 1); // recursive step
+        if (n == 0) return 1; // b'0 is always 1
+        return (int)Math.pow(b, n) + sumPowers(b, n - 1);
     }
 
     /**
@@ -66,9 +66,9 @@ public class Main {
      * making n calls and printing on the way back up the stack
      */
     public static void reverseSequence(int n, Scanner sc) {
-        if (n == 0) return; // base case
-        int current = sc.nextInt(); // read current element
-        reverseSequence(n - 1, sc); // recurse to get the rest
-        System.out.print(current + " "); // print after recursion to reverse
+        if (n == 0) return;
+        int current = sc.nextInt();
+        reverseSequence(n - 1, sc);
+        System.out.print(current + " ");
     }
 }
